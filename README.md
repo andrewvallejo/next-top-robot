@@ -24,9 +24,9 @@
 
 </div>
 
-Use Node 22. Clone the project, install dependencies, and run. The Vite production build is written to `build/`. Netlify uses `public/_redirects` for client-side routes.
+Use Node.js 22.12 or later in the 22.x series and Yarn Classic (1.x). The Vite production build is written to `build/`. Netlify uses `public/_redirects` for client-side routes.
 
-```jsx
+```sh
 git clone git@github.com:andrewvallejo/next-top-robot.git
 cd next-top-robot
 yarn install --frozen-lockfile
